@@ -134,7 +134,7 @@ class Adithya:
 
 | Degree | Institution | Year | Score |
 |:--|:--|:--:|:--:|
-| MSc Data Science | SASTRA University, Thanjavur | 2025 – Present | 6.96 CGPA |
+| MSc Data Science | SASTRA University, Thanjavur | 2025 – Present | 7.5 CGPA |
 | BCA | Bishop Heber College, Trichy | 2022 – 2025 | 8.21 CGPA |
 | 12th (HSC) | St. Joseph's Hr. Sec. School | 2022 | 80% |
 | 10th (SSLC) | St. Joseph's Hr. Sec. School | 2020 | 74% |
